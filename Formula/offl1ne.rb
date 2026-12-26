@@ -1,26 +1,26 @@
 class Offl1ne < Formula
   desc "Take your digital life offline — Google Drive/Takeout migration and portable local/NAS Google Suite"
   homepage "https://github.com/aterreno/offl1ne"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.0/offl1ne_0.2.0_darwin_arm64.tar.gz"
-      sha256 "9eb3dd3e17c9027f8b06172dc53ef23ef316a84108d9e8ec6916f91be9cf9fcd"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_darwin_arm64.tar.gz"
+      sha256 "a2ca7f1c2c3b52991734d13d611760240f913bb632eb2d8265d0724cd06cfc8f"
     else
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.0/offl1ne_0.2.0_darwin_amd64.tar.gz"
-      sha256 "9d0d1716c893c01711e7cf30004caa94772ddb9a7ecb74089ecda46968c4ab36"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_darwin_amd64.tar.gz"
+      sha256 "138ef5f45eab49c7d5bb84cd67881eae3428ac39a72cdd5556c041f7616f1c4f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.0/offl1ne_0.2.0_linux_arm64.tar.gz"
-      sha256 "3e138248d1371614e54555b9dc1795b0ac821028b43d376d2110efba3dc8611f"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_linux_arm64.tar.gz"
+      sha256 "d08fa626664bc55b72203cd0eaafb92c6ad209accee3f61a9fe0eef78d1cb2e1"
     else
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.0/offl1ne_0.2.0_linux_amd64.tar.gz"
-      sha256 "f9c990fcb9435c4c69e636bcaa910e1793dcd1a0767e27c467d21b2089532f47"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_linux_amd64.tar.gz"
+      sha256 "4673abaf531ef8068d7c013dd8bc4ed5fd6db9e1b00c0c3c7320d0d473a9e9d9"
     end
   end
 
