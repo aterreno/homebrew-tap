@@ -1,26 +1,26 @@
 class Offl1ne < Formula
   desc "Take your digital life offline — Google Drive/Takeout migration and portable local/NAS Google Suite"
   homepage "https://github.com/aterreno/offl1ne"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_darwin_arm64.tar.gz"
-      sha256 "a2ca7f1c2c3b52991734d13d611760240f913bb632eb2d8265d0724cd06cfc8f"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.0/offl1ne_0.3.0_darwin_arm64.tar.gz"
+      sha256 "72c69684dc9daf2b1b14eb2565f9ce7983c48138b2bbbd124effdd5913aa840a"
     else
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_darwin_amd64.tar.gz"
-      sha256 "138ef5f45eab49c7d5bb84cd67881eae3428ac39a72cdd5556c041f7616f1c4f"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.0/offl1ne_0.3.0_darwin_amd64.tar.gz"
+      sha256 "aea63892cd5885b77b20ef34ff20024a3de929d269b06cc7ab3e905299fe2380"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_linux_arm64.tar.gz"
-      sha256 "d08fa626664bc55b72203cd0eaafb92c6ad209accee3f61a9fe0eef78d1cb2e1"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.0/offl1ne_0.3.0_linux_arm64.tar.gz"
+      sha256 "0efae1702fc570faa4634e0dc175bc391b4b6022f011897646baa441d7abf726"
     else
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.2.1/offl1ne_0.2.1_linux_amd64.tar.gz"
-      sha256 "4673abaf531ef8068d7c013dd8bc4ed5fd6db9e1b00c0c3c7320d0d473a9e9d9"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.0/offl1ne_0.3.0_linux_amd64.tar.gz"
+      sha256 "2e4ce43139e23376e965c4ccd2376d52889da56b39fe845605e5138e67a03117"
     end
   end
 
@@ -37,6 +37,7 @@ class Offl1ne < Formula
       3-command quick start (zero config required):
         offl1ne start
         offl1ne sync
+        offl1ne takeout pull --delete-archives   # after "Add to Drive" on takeout.google.com
         offl1ne stop
     EOS
   end
