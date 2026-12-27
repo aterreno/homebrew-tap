@@ -1,26 +1,26 @@
 class Offl1ne < Formula
   desc "Take your digital life offline — Google Drive/Takeout migration and portable local/NAS Google Suite"
   homepage "https://github.com/aterreno/offl1ne"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.1/offl1ne_0.3.1_darwin_arm64.tar.gz"
-      sha256 "483e39c1516ef94c407a1fb43720d3897bc70d7df841e30a7e1d696dfc3e99d5"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.4.0/offl1ne_0.4.0_darwin_arm64.tar.gz"
+      sha256 "0b1e82b52cec5c256e1b6ef1df7037d15f7e360a845f1f59c2b0e9dcf26e9f82"
     else
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.1/offl1ne_0.3.1_darwin_amd64.tar.gz"
-      sha256 "c164dff57fdc42cad9da3c3cf4654e5fbe2c98d1259a21581a8c8af935d3c707"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.4.0/offl1ne_0.4.0_darwin_amd64.tar.gz"
+      sha256 "381c83613bfd1e8fe6a4899b993c831986646c3d082e134b8f287cc5c412e621"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.1/offl1ne_0.3.1_linux_arm64.tar.gz"
-      sha256 "6fa02f1fadd6f4515ed842aaec6d2581ac520020f25cc3866a6dad263669e403"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.4.0/offl1ne_0.4.0_linux_arm64.tar.gz"
+      sha256 "40a3bffea07f9dd46f1fd8a636e47b3271c5a02f3c085b65cc14edbf1ebf225e"
     else
-      url "https://github.com/aterreno/offl1ne/releases/download/v0.3.1/offl1ne_0.3.1_linux_amd64.tar.gz"
-      sha256 "0a9869e1f737b6827dcbb4136bd88446c2c62cefd2e9544913045c9ebc7e36ac"
+      url "https://github.com/aterreno/offl1ne/releases/download/v0.4.0/offl1ne_0.4.0_linux_amd64.tar.gz"
+      sha256 "9cda8b23a8c4724788e9642d0a455194c5e9d032715e201a1deeac9011320a15"
     end
   end
 
@@ -34,10 +34,12 @@ class Offl1ne < Formula
       Recommended companion tools:
         brew install rclone exiftool
 
-      3-command quick start (zero config required):
+      Quick start (zero config required):
         offl1ne start
         offl1ne sync
         offl1ne takeout pull --delete-archives   # after "Add to Drive" on takeout.google.com
+        offl1ne import all                       # Contacts + Calendar -> Nextcloud, index Gmail
+        offl1ne mail serve                       # Browse your offline Gmail at http://localhost:8095
         offl1ne stop
     EOS
   end
